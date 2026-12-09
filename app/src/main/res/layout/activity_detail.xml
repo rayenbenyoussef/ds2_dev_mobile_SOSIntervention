@@ -1,14 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Fiche d'intervention"
-        android:textSize="22sp" />
-
-</LinearLayout>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/surface">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="FICHE D'INTERVENTION" android:textColor="@color/navy" android:textSize="23sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:gravity="center" android:background="#FFFFFF" android:padding="24dp" android:layout_marginTop="18dp">
+            <ImageView android:id="@+id/imgDetail" android:layout_width="76dp" android:layout_height="76dp" android:contentDescription="Spécialité" />
+            <TextView android:id="@+id/txtDetailNom" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="@color/navy" android:textSize="22sp" android:textStyle="bold" android:paddingTop="12dp" />
+            <TextView android:id="@+id/txtDetailSpecialite" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="@color/muted" android:textSize="16sp" android:paddingTop="4dp" />
+            <TextView android:id="@+id/txtDetailPosition" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="@color/blue" android:textStyle="bold" android:paddingTop="12dp" />
+            <TextView android:id="@+id/txtDetailTarif" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="@color/navy" android:textSize="20sp" android:textStyle="bold" android:paddingTop="12dp" />
+            <TextView android:id="@+id/txtDetailDisponibilite" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textStyle="bold" android:paddingTop="8dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Téléphone"
+                android:textColor="@color/muted" android:paddingTop="18dp" />
+            <TextView android:id="@+id/txtDetailTelephone" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/navy" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Email"
+                android:textColor="@color/muted" android:paddingTop="10dp" />
+            <TextView android:id="@+id/txtDetailEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/navy" />
+        </LinearLayout>
+        <Button android:id="@+id/btnAppeler" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Appeler" android:textAllCaps="false" android:layout_marginTop="18dp" />
+        <Button android:id="@+id/btnLocaliser" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Localiser sur la carte" android:textAllCaps="false" />
+        <Button android:id="@+id/btnDevis" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Demander un devis" android:textAllCaps="false" />
+        <Button android:id="@+id/btnRetour" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Retour à l'annuaire" android:textAllCaps="false" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Rayen Ben Youusef • Maram Ayari" android:textColor="@color/muted" android:textSize="11sp" android:gravity="center" android:padding="12dp" />
+    </LinearLayout>
+</ScrollView>
