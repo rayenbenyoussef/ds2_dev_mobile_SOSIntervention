@@ -1,14 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="SOS Intervention"
-        android:textSize="24sp" />
-
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/surface" android:padding="18dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="SOS INTERVENTION" android:textColor="@color/navy" android:textSize="25sp"
+        android:textStyle="bold" android:letterSpacing="0.04" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Trouvez rapidement un professionnel près de chez vous" android:textColor="@color/muted"
+        android:textSize="14sp" android:paddingTop="4dp" android:paddingBottom="14dp" />
+    <CheckBox android:id="@+id/checkDisponibles" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Afficher uniquement les disponibles"
+        android:textColor="@color/navy" android:padding="10dp" android:background="#FFFFFF" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ANNUAIRE DES INTERVENANTS" android:textColor="@color/muted" android:textStyle="bold"
+        android:textSize="12sp" android:paddingTop="16dp" android:paddingBottom="8dp" />
+    <ListView android:id="@+id/listExperts" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:divider="#E7ECF2"
+        android:dividerHeight="8dp" android:clipToPadding="false" android:paddingBottom="8dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Projet réalisé par Rayen Ben Youusef &amp; Maram Ayari" android:textColor="@color/muted"
+        android:textSize="11sp" android:gravity="center" android:paddingTop="8dp" />
 </LinearLayout>
