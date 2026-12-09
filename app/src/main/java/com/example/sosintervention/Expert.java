@@ -1,6 +1,5 @@
 package com.example.sosintervention;
 
-// صنف يمثل خبيرا واحدا في التطبيق 1
 public class Expert {
     private String nom;
     private String specialite;
@@ -12,7 +11,6 @@ public class Expert {
     private boolean estDisponible;
     private int iconeResId;
 
-    // Constructor لتسجيل جميع معلومات الخبير 2
     public Expert(String nom, String specialite, double tarifHoraire,
                   String telephone, String email, double latitude,
                   double longitude, boolean estDisponible, int iconeResId) {
@@ -27,7 +25,6 @@ public class Expert {
         this.iconeResId = iconeResId;
     }
 
-    // Getters لاسترجاع معلومات الخبير 3
     public String getNom() { return nom; }
     public String getSpecialite() { return specialite; }
     public double getTarifHoraire() { return tarifHoraire; }

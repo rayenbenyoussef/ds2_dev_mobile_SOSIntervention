@@ -11,7 +11,6 @@ import android.widget.TextView;
 import android.widget.Toast;
 import android.graphics.Color;
 
-// النشاط الثاني لعرض بطاقة الخبير 1
 public class DetailActivity extends Activity {
     private String nom;
     private String specialite;
@@ -25,7 +24,6 @@ public class DetailActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detail);
 
-        // استقبال المعلومات المرسلة من MainActivity 2
         Intent source = getIntent();
         nom = source.getStringExtra("RBY_EXPERT_NOM");
         specialite = source.getStringExtra("RBY_EXPERT_SPECIALITE");
@@ -39,7 +37,6 @@ public class DetailActivity extends Activity {
         int rang = source.getIntExtra("RBY_POSITION", 1);
         int total = source.getIntExtra("RBY_TOTAL", 12);
 
-        // عرض المعلومات داخل عناصر الواجهة 3
         ImageView image = findViewById(R.id.imgDetail);
         TextView txtNom = findViewById(R.id.txtDetailNom);
         TextView txtSpecialite = findViewById(R.id.txtDetailSpecialite);
@@ -64,7 +61,6 @@ public class DetailActivity extends Activity {
             txtDisponibilite.setTextColor(Color.RED);
         }
 
-        // ربط الأزرار بالعمليات المطلوبة 4
         Button btnAppeler = findViewById(R.id.btnAppeler);
         Button btnLocaliser = findViewById(R.id.btnLocaliser);
         Button btnDevis = findViewById(R.id.btnDevis);
@@ -88,20 +84,17 @@ public class DetailActivity extends Activity {
         });
     }
 
-    // فتح لوحة الاتصال مع الرقم دون إجراء المكالمة 5
     private void appeler() {
         Intent intent = new Intent(Intent.ACTION_DIAL, Uri.parse("tel:" + telephone));
         lancerIntentExterne(intent, "Aucune application téléphonique disponible.");
     }
 
-    // فتح تطبيق الخرائط باستعمال إحداثيات GPS 6
     private void localiser() {
         Uri geo = Uri.parse("geo:" + latitude + "," + longitude + "?q=" + latitude + "," + longitude + "(" + Uri.encode(nom) + ")");
         Intent intent = new Intent(Intent.ACTION_VIEW, geo);
         lancerIntentExterne(intent, "Aucune application de cartographie disponible.");
     }
 
-    // إعداد طلب devis عبر البريد الإلكتروني مع التوقيع 7
     private void demanderDevis() {
         String sujet = "Demande de devis - SOS Intervention";
         String corps = "Bonjour " + nom + ",\n\nJe souhaite obtenir un devis pour votre service : " + specialite
@@ -113,7 +106,6 @@ public class DetailActivity extends Activity {
         lancerIntentExterne(intent, "Aucune application de messagerie électronique disponible.");
     }
 
-    // التحقق من وجود تطبيق مناسب قبل تشغيل Intent ضمني 8
     private void lancerIntentExterne(Intent intent, String messageErreur) {
         if (intent.resolveActivity(getPackageManager()) != null) {
             startActivity(intent);

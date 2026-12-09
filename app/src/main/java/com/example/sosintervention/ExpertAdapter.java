@@ -12,7 +12,6 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import java.util.List;
 
-// Adapter لربط قائمة الخبراء مع ListView 1
 public class ExpertAdapter extends ArrayAdapter<Expert> {
     private LayoutInflater inflater;
 
@@ -21,14 +20,12 @@ public class ExpertAdapter extends ArrayAdapter<Expert> {
         inflater = LayoutInflater.from(context);
     }
 
-    // تحديث نفس Adapter دون إنشاء Adapter جديد 2
     public void updateData(List<Expert> nouvelleListe) {
         clear();
         addAll(nouvelleListe);
         notifyDataSetChanged();
     }
 
-    // إنشاء وعرض كل سطر في القائمة 3
     @Override
     public View getView(int position, View convertView, ViewGroup parent) {
         View ligne = convertView;
@@ -57,12 +54,10 @@ public class ExpertAdapter extends ArrayAdapter<Expert> {
             disponibilite.setTextColor(Color.rgb(220, 38, 38));
         }
 
-        // إعادة الشكل العادي قبل فحص الشرط 4
         ligne.setBackgroundColor(Color.WHITE);
         tarif.setTextColor(Color.rgb(20, 33, 61));
         tarif.setPaintFlags(tarif.getPaintFlags() & (~Paint.STRIKE_THRU_TEXT_FLAG));
 
-        // إذا كان الخبير غير متاح وسعره أكبر من 50 دينارا 5
         if (!expert.isEstDisponible() && expert.getTarifHoraire() > 50) {
             ligne.setBackgroundColor(Color.rgb(238, 241, 245));
             tarif.setTextColor(Color.RED);

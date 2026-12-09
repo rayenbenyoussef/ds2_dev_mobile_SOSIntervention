@@ -8,7 +8,6 @@ import android.widget.CheckBox;
 import android.widget.ListView;
 import java.util.ArrayList;
 
-// النشاط الرئيسي الذي يعرض دليل الخبراء 1
 public class MainActivity extends Activity {
     private ArrayList<Expert> tousLesExperts;
     private ExpertAdapter adapter;
@@ -19,16 +18,13 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // ربط عناصر XML مع Java 2
         filtreDisponibles = findViewById(R.id.checkDisponibles);
         ListView liste = findViewById(R.id.listExperts);
 
-        // تحميل الخبراء ثم إنشاء Adapter مرة واحدة 3
         chargerExperts();
         adapter = new ExpertAdapter(this, tousLesExperts);
         liste.setAdapter(adapter);
 
-        // عند تغيير CheckBox يتم تحديث نفس Adapter 4
         filtreDisponibles.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -36,7 +32,6 @@ public class MainActivity extends Activity {
             }
         });
 
-        // فتح صفحة التفاصيل عند الضغط على خبير 5
         liste.setOnItemClickListener(new android.widget.AdapterView.OnItemClickListener() {
             @Override
             public void onItemClick(android.widget.AdapterView<?> parent, View view, int position, long id) {
@@ -48,7 +43,6 @@ public class MainActivity extends Activity {
         });
     }
 
-    // إضافة 12 خبيرا مختلفا إلى ArrayList 6
     private void chargerExperts() {
         tousLesExperts = new ArrayList<Expert>();
         tousLesExperts.add(new Expert("Mohamed Ben Salem", "Plombier", 35, "+21620111222", "mohamed.plomberie@example.com", 36.8065, 10.1815, true, R.drawable.ic_plumber));
@@ -65,7 +59,6 @@ public class MainActivity extends Activity {
         tousLesExperts.add(new Expert("Anis Mejri", "Jardinier", 28, "+21653123456", "anis.jardin@example.com", 36.7800, 10.2300, true, R.drawable.ic_garden));
     }
 
-    // تطبيق فلتر الخبراء المتاحين 7
     private void appliquerFiltre() {
         ArrayList<Expert> resultat = new ArrayList<Expert>();
         for (int i = 0; i < tousLesExperts.size(); i++) {
@@ -77,7 +70,6 @@ public class MainActivity extends Activity {
         adapter.updateData(resultat);
     }
 
-    // إرسال جميع معلومات الخبير إلى النشاط الثاني 8
     private void ouvrirDetails(Expert expert, int rang, int total) {
         Intent intent = new Intent(MainActivity.this, DetailActivity.class);
         intent.putExtra("RBY_EXPERT_NOM", expert.getNom());
