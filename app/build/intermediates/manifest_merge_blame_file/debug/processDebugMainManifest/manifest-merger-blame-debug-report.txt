@@ -1,0 +1,49 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.sosintervention"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="28" />
+10
+11    <application
+11-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:5-11:19
+12        android:allowBackup="true"
+12-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:18-44
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="SOS Intervention"
+15-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:45-77
+16        android:supportsRtl="true"
+16-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:110-136
+17        android:testOnly="true"
+18        android:theme="@style/AppTheme" >
+18-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:78-109
+19        <activity
+19-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:4:9-77
+20            android:name="com.example.sosintervention.DetailActivity"
+20-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:4:19-49
+21            android:exported="false" />
+21-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:4:50-74
+22        <activity
+22-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:5:9-10:20
+23            android:name="com.example.sosintervention.MainActivity"
+23-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:5:19-47
+24            android:exported="true" >
+24-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:5:48-71
+25            <intent-filter>
+25-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:6:13-9:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:7:17-69
+26-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:7:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:8:17-77
+28-->F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:8:27-74
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>

@@ -1,0 +1,7 @@
+#Wed Dec 09 18:11:56 WAT 2026
+base.0=F\:\\code\\fsegt\\dev_mobile_fsegt\\SOS-Intervention\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.1=F\:\\code\\fsegt\\dev_mobile_fsegt\\SOS-Intervention\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\15\\classes.dex
+path.0=0/classes.dex
+path.1=15/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

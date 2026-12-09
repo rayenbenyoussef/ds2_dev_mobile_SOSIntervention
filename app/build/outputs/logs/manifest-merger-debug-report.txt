@@ -1,0 +1,57 @@
+-- Merging decision tree log ---
+manifest
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:2:1-12:12
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:2:1-12:12
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:2:1-12:12
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:2:1-12:12
+	package
+		INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:5-11:19
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:5-11:19
+	android:extractNativeLibs
+		INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:110-136
+	android:label
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:45-77
+	android:allowBackup
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:18-44
+	android:theme
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:3:78-109
+activity#com.example.sosintervention.DetailActivity
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:4:9-77
+	android:exported
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:4:50-74
+	android:name
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:4:19-49
+activity#com.example.sosintervention.MainActivity
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:5:9-10:20
+	android:exported
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:5:48-71
+	android:name
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:5:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:6:13-9:29
+action#android.intent.action.MAIN
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:7:17-69
+	android:name
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:7:25-66
+category#android.intent.category.LAUNCHER
+ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:8:17-77
+	android:name
+		ADDED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml:8:27-74
+uses-sdk
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from F:\code\fsegt\dev_mobile_fsegt\SOS-Intervention\app\src\main\AndroidManifest.xml

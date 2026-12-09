@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.sosintervention.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "F:\\code\\fsegt\\dev_mobile_fsegt\\SOS-Intervention\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "530"
+                    },
+                    "to": {
+                        "startLines": "9",
+                        "startColumns": "4",
+                        "startOffsets": "347",
+                        "endLines": "16",
+                        "endColumns": "12",
+                        "endOffsets": "822"
+                    }
+                },
+                {
+                    "source": "F:\\code\\fsegt\\dev_mobile_fsegt\\SOS-Intervention\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "3,5,7,2,6,4",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "94,175,253,55,215,133",
+                        "endColumns": "38,39,39,38,37,41",
+                        "endOffsets": "128,210,288,89,248,170"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,94,134,174,213,251",
+                        "endColumns": "38,39,39,38,37,41",
+                        "endOffsets": "89,129,169,208,246,288"
+                    }
+                },
+                {
+                    "source": "F:\\code\\fsegt\\dev_mobile_fsegt\\SOS-Intervention\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "0",
+                        "startColumns": "11",
+                        "startOffsets": "11",
+                        "endColumns": "60",
+                        "endOffsets": "60"
+                    },
+                    "to": {
+                        "startLines": "8",
+                        "startColumns": "4",
+                        "startOffsets": "293",
+                        "endColumns": "53",
+                        "endOffsets": "342"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_roof.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_roof.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_garden.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_garden.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_paint.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_paint.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_electric.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_electric.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/layout_item_expert.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/layout/item_expert.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/layout_activity_detail.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_pest.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_pest.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_coffee.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_coffee.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_washer.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_washer.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_lock.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_ac.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_ac.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_glass.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_glass.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_telecom.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_telecom.xml"
+    },
+    {
+        "merged": "com.example.sosintervention.app-debug-4:/drawable_ic_plumber.xml.flat",
+        "source": "com.example.sosintervention.app-main-6:/drawable/ic_plumber.xml"
+    }
+]
